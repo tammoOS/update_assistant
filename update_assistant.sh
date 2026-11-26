@@ -1,5 +1,5 @@
 #!/bin/bash
-v="2.5" 
+v="2.6" 
 echo "YOU NEED AN INTERNET CONNECTION!"
 read -p "Do you want to check for Updates?(y/n) " Y
 case $Y in
@@ -77,6 +77,13 @@ xfconf-query -c xfwm4 -p /general/tile_on_move -n -t bool -s true
 xfconf-query -c xfwm4 -p /general/wrap_windows -n -t bool -s false
 xfconf-query -c xfwm4 -p /general/snap_to_border -n -t bool -s true
 xfconf-query -c xfce4-panel -p /plugins/plugin-17/show-labels -s false
+
+cd /usr/share/backgrounds
+wget -O tammoOS_backround.png https://drive.usercontent.google.com/download?id=1umTP6kn7fwmTOPubzaPDcE28wZ0B5cFb&export=download&authuser=0
+wget -O beautiful.png https://drive.usercontent.google.com/download?id=1asxaQ5_VwDkSl_McrmsahetcUlydg56B&export=download&authuser=0
+wget -O mountains.png https://drive.usercontent.google.com/download?id=1b95mR-pL9k4GazwBQxbu2p-mcotfmwj-&export=download&authuser=0
+notify-send "Update Assistant" "tammoOS got new backrounds!"
+
 git clone https://github.com/tammoOS/update_assistant/
 cd update_assistant
 chmod +x update_assistant.sh
