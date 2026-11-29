@@ -84,9 +84,9 @@ echo "Please press ENTER 3 Times every second to continue"
 wget -O tammoOS_backround.png https://drive.usercontent.google.com/download?id=1umTP6kn7fwmTOPubzaPDcE28wZ0B5cFb&export=download&authuser=0
 wget -O beautiful.png https://drive.usercontent.google.com/download?id=1asxaQ5_VwDkSl_McrmsahetcUlydg56B&export=download&authuser=0
 wget -O mountains.png https://drive.usercontent.google.com/download?id=1b95mR-pL9k4GazwBQxbu2p-mcotfmwj-&export=download&authuser=0
-cp "$HOME/tammoOS_backround.png" /usr/share/backrounds
-cp "$HOME/beautiful.png" /usr/share/backrounds
-cp "$HOME/mountains.png" /usr/share/backrounds
+cp "$HOME/wallpapers/tammoOS_backround.png" /usr/share/backgrounds
+cp "$HOME/wallpapers/beautiful.png" /usr/share/backgrounds
+cp "$HOME/wallpapers/mountains.png" /usr/share/backgrounds
 notify-send "Update Assistant" "tammoOS got new backrounds!"
 rm -rf $HOME/wallpapers
 
