@@ -90,6 +90,7 @@ sudo cp "$HOME/wallpapers/beautiful" /usr/share/backgrounds
 sudo cp "$HOME/wallpapers/mountains" /usr/share/backgrounds
 notify-send "Update Assistant" "tammoOS got new backrounds!"
 rm -rf $HOME/wallpapers
+rm $HOME/wget-log
 
 cd $HOME
 git clone https://github.com/tammoOS/update_assistant/
