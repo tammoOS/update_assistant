@@ -81,9 +81,10 @@ xfconf-query -c xfce4-panel -p /plugins/plugin-17/show-labels -s false
 mkdir wallpapers
 cd $HOME/wallpapers
 echo "Please press ENTER 3 Times every second to continue"
-wget -c tammoOS_background https://drive.usercontent.google.com/download?id=1umTP6kn7fwmTOPubzaPDcE28wZ0B5cFb&export=download&authuser=0
-wget -c beautiful https://drive.usercontent.google.com/download?id=1asxaQ5_VwDkSl_McrmsahetcUlydg56B&export=download&authuser=0
-wget -c mountains https://drive.usercontent.google.com/download?id=1b95mR-pL9k4GazwBQxbu2p-mcotfmwj-&export=download&authuser=0
+wget -O tammoOS_background https://drive.usercontent.google.com/download?id=1umTP6kn7fwmTOPubzaPDcE28wZ0B5cFb&export=download&authuser=0
+wget -O beautiful https://drive.usercontent.google.com/download?id=1asxaQ5_VwDkSl_McrmsahetcUlydg56B&export=download&authuser=0
+wget -O mountains https://drive.usercontent.google.com/download?id=1b95mR-pL9k4GazwBQxbu2p-mcotfmwj-&export=download&authuser=0
+sleep 10
 cp "$HOME/wallpapers/tammoOS_background" /usr/share/backgrounds
 cp "$HOME/wallpapers/beautiful" /usr/share/backgrounds
 cp "$HOME/wallpapers/mountains" /usr/share/backgrounds
