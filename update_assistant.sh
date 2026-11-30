@@ -34,10 +34,10 @@ EOF
 sudo chmod +x autoupdate.desktop
 esac
 fi
-read -p "Is this version of tammoOS correct?(y/n): $HOSTNAME" Y
+read -p "Is this version of tammoOS correct?(y/n) : $HOSTNAME" Y
 case $Y in
 n)
-read -p "With Version is right (2.1.1 or newer)" Version
+read -p "With Version is right (2.1.1 or newer) " Version
 case $Version in
 2.1.1)
 echo "Please enter your root passwort first"
@@ -65,6 +65,9 @@ xfconf-query --channel=xfwm4 --property=/general/inactive_opacity --set=100
 xfconf-query -c xfce4-panel -p /panels/panel-1/leave-opacity -n -t int -s 100
 
 fi
+read -p "Did you already install drivers manually? (y/n) " drivers
+case $drivers in
+n)
 echo -e "\033[41mUpdate the System and clean up.\033[0m"
 sudo apt update
 sudo apt upgrade
@@ -72,6 +75,8 @@ sudo apt clean
 sudo apt autoremove --purge
 sudo apt autoclean
 sudo apt --fix-broken install
+esac
+fi
 
 xfconf-query -c xfwm4 -p /general/tile_on_move -n -t bool -s true
 xfconf-query -c xfwm4 -p /general/wrap_windows -n -t bool -s false
