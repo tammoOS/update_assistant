@@ -76,7 +76,6 @@ sudo apt autoremove --purge
 sudo apt autoclean
 sudo apt --fix-broken install
 esac
-fi
 
 xfconf-query -c xfwm4 -p /general/tile_on_move -n -t bool -s true
 xfconf-query -c xfwm4 -p /general/wrap_windows -n -t bool -s false
