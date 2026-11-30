@@ -1,5 +1,5 @@
 #!/bin/bash
-v="2.6" 
+v="2.7" 
 echo "YOU NEED AN INTERNET CONNECTION!"
 read -p "Do you want to check for Updates?(y/n) " Y
 case $Y in
@@ -91,6 +91,9 @@ sudo cp "$HOME/wallpapers/mountains" /usr/share/backgrounds
 notify-send "Update Assistant" "tammoOS got new backrounds!"
 rm -rf $HOME/wallpapers
 rm $HOME/wget-log
+
+sudo apt install smbclient cifs-utils gvfs-backends gvfs-fuse
+sudo apt install thunar-volman
 
 cd $HOME
 git clone https://github.com/tammoOS/update_assistant/
